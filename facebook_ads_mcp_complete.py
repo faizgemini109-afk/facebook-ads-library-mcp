@@ -1,4 +1,7 @@
 # facebook_ads_mcp_complete.py
+import utils.http_session
+import utils.transport
+import utils.session
 from fastmcp import FastMCP
 import requests
 import json
